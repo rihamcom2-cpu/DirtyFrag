@@ -1,0 +1,17 @@
+SYSTEM
+app version: 1.16
+manufacturer: samsung
+model: SM-E346B
+android version: 17
+security patch: 2026-10-05
+kernel version: 6.6.127-android15-8-p859335e-abogkiE346BXXUEGZK2-4k
+SETUP
+found ko_target: /vendor/lib64/libbinderdebug.so
+encap port: 50450
+spi: 0x40da3ac4
+PATCHING
+patch: crash_dump64 <- splicehelper (1408 bytes)
+patched 1408 bytes to /apex/com.android.runtime/bin/crash_dump64
+patch: crash_dump64 verification failed
+patch: DEVICE NOT VULNERABLE
+EXPLOIT FAILED: FAILED TO PATCH FILES
